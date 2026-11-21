@@ -49,6 +49,7 @@ export default {
     rates: 'Tarifas',
     contact: 'Contacto',
     quote: 'Pedir presupuesto',
+    call: 'Llamar',
     allServices: 'Todos nuestros servicios',
     allFleet: 'Toda la flota',
     overview: 'Vista general',
@@ -71,15 +72,16 @@ export default {
 
   footer: {
     blurb: 'Alquiler de limusinas, coches con chófer, monovolúmenes, minibuses y autocares con conductor en Bruselas y en toda Bélgica. Chóferes con experiencia, vehículos premium y un servicio que se adapta a su itinerario.',
-    note: 'Reservas y presupuestos solo por correo electrónico: respuesta rápida, los siete días de la semana.',
+    note: 'Reservas y presupuestos por teléfono o por correo electrónico: respuesta rápida, los siete días de la semana.',
     colServices: 'Servicios',
     colFleet: 'Nuestra flota',
     colInfo: 'Información',
     infoLinks: [['drivers', 'Nuestros chóferes'], ['rates', 'Tarifas orientativas'], ['contact', 'Pedir presupuesto'], ['legal', 'Aviso legal'], ['privacy', 'Política de privacidad']],
     rights: 'Bruselas, Bélgica. Todos los derechos reservados.',
     barLinks: [['legal', 'Aviso legal'], ['privacy', 'Privacidad'], ['contact', 'Contacto']],
+    dockCall: 'Llamar',
     dockWrite: 'Escribirnos',
-    dockQuote: 'Presupuesto gratis',
+    dockQuote: 'Presupuesto',
   },
 
   form: {
@@ -263,6 +265,7 @@ export default {
     title: 'Pida su presupuesto personalizado',
     intro: 'Cuéntenos su viaje: le responderemos con una propuesta clara y el vehículo que mejor se adapte a su grupo.',
     checks: ['Respuesta en un día laborable', 'Presupuesto gratuito y sin compromiso', 'Asesoramiento sobre el vehículo más adecuado', 'Para particulares y empresas'],
+    phoneLabel: 'Llámenos directamente',
     mailLabel: 'Escríbanos directamente',
   },
 

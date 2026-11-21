@@ -111,6 +111,7 @@ function footer(L) {
           <p class="brand-mark foot-brand">${SITE.brand}</p>
           <img src="${L.up}${SITE.logo}" alt="Limousine Bruxelles" class="foot-logo" width="2009" height="584" loading="lazy">
           <p>${L.footer.blurb}</p>
+          <a href="tel:${SITE.phoneHref}" class="foot-mail"><i class="fas fa-phone" aria-hidden="true"></i> ${SITE.phone}</a>
           <a href="mailto:${SITE.email}" class="foot-mail"><i class="fas fa-envelope" aria-hidden="true"></i> ${SITE.email}</a>
           <p class="foot-note">${L.footer.note}</p>
         </div>
@@ -128,6 +129,7 @@ function footer(L) {
   </footer>
 
   <div class="dock" id="dock">
+    <a href="tel:${SITE.phoneHref}" class="dock-call"><i class="fas fa-phone" aria-hidden="true"></i> ${L.footer.dockCall}</a>
     <a href="mailto:${SITE.email}"><i class="fas fa-envelope" aria-hidden="true"></i> ${L.footer.dockWrite}</a>
     <a href="${link(L, 'contact')}"><i class="fas fa-file-signature" aria-hidden="true"></i> ${L.footer.dockQuote}</a>
   </div>`;
@@ -143,6 +145,7 @@ export function ctaBand(L, title, text) {
       <p>${text}</p>
       <div class="btn-row center">
         <a href="${link(L, 'contact')}" class="btn btn-gold btn-lg">${L.ui.quote} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        <a href="tel:${SITE.phoneHref}" class="btn btn-ghost btn-lg"><i class="fas fa-phone" aria-hidden="true"></i> ${SITE.phone}</a>
         <a href="mailto:${SITE.email}" class="btn btn-ghost btn-lg"><i class="fas fa-envelope" aria-hidden="true"></i> ${SITE.email}</a>
       </div>
     </div>
@@ -305,6 +308,15 @@ function organizationSchema(L) {
     }[L.code],
     url: `${SITE.domain}/`,
     email: SITE.email,
+    telephone: SITE.phoneHref,
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: SITE.phoneHref,
+      email: SITE.email,
+      contactType: 'reservations',
+      areaServed: ['BE', 'EU'],
+      availableLanguage: ['fr', 'en', 'es', 'nl'],
+    },
     logo: `${SITE.domain}/${SITE.logo}`,
     image: photoUrl('hero'),
     priceRange: '€€€',
@@ -405,6 +417,7 @@ export function layout(L, { slug, title, description, keywords = '', body, schem
   <div class="topbar">
     <div class="wrap">
       <span class="tb-hide"><i class="fas fa-location-dot" aria-hidden="true"></i> ${L.topbar.area}</span>
+      <a href="tel:${SITE.phoneHref}" class="tb-phone"><i class="fas fa-phone" aria-hidden="true"></i> ${SITE.phone}</a>
       <a href="mailto:${SITE.email}"><i class="fas fa-envelope" aria-hidden="true"></i> ${SITE.email}</a>
       <span class="tb-hide"><i class="fas fa-clock" aria-hidden="true"></i> ${L.topbar.hours}</span>
     </div>

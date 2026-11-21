@@ -4,6 +4,8 @@ export const SITE = {
   brand: 'Aurum',                        // nom court, pour les textes courants
   domain: 'https://limousinebruxelles.com',
   email: 'info@limousinebruxelles.com',
+  phone: '(+32) 48 900 15 30',             // affichage, identique dans les trois langues
+  phoneHref: '+32489001530',               // href tel: et schema.org (format E.164)
   logo: 'img/logo-limousine-bruxelles.png',
 };
 

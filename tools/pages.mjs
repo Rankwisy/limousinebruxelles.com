@@ -220,12 +220,14 @@ function contactPage(L) {
   const inner = `${contactSection(L, { title: p.contactTitle, intro: p.contactIntro })}
   <section class="sec-bone">
     <div class="wrap">
-      <div class="grid g-3 rv">
-        ${p.cards.map(([i, t, d], n) => `<article class="card">
+      <div class="grid g-4 rv">
+        ${p.cards.map(([i, t, d, kind]) => `<article class="card">
           <span class="ico"><i class="fas fa-${i}" aria-hidden="true"></i></span>
           <h3>${t}</h3>
           <p>${d}</p>
-          ${n === 0 ? `<a class="link-arrow" href="mailto:${SITE.email}">${SITE.email} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>` : ''}
+          ${kind === 'tel' ? `<a class="link-arrow" href="tel:${SITE.phoneHref}">${SITE.phone} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>`
+            : kind === 'mail' ? `<a class="link-arrow" href="mailto:${SITE.email}">${SITE.email} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>`
+            : ''}
         </article>`).join('\n        ')}
       </div>
     </div>

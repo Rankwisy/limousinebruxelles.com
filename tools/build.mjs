@@ -102,14 +102,15 @@ write('llms.txt', `# ${SITE.name}
 > chauffeurs, Mercedes V-Class minivans, minibuses and motorcoaches (buses) with
 > a professional driver. Serving Brussels and the whole of Belgium, with airport
 > transfers, weddings, VIP travel, conferences and group transportation.
-> Quotes and bookings in English, French or Spanish, by email.
+> Quotes and bookings in English, French or Spanish, by phone or email.
 
 ## Key facts
 
 - Business: ${SITE.name} (also known as Limousine Bruxelles)
 - Based in: Brussels, Belgium. Serves all of Belgium and neighbouring countries on request.
-- Contact: ${SITE.email} (email only — no phone number published)
-- Languages: English, French, Dutch
+- Phone: ${SITE.phone} (dial ${SITE.phoneHref}) — fastest way to reach us
+- Email: ${SITE.email}
+- Languages: English, French, Spanish, Dutch
 - Capacity: 1 to approximately 50 passengers
 - Vehicles: Mercedes S-Class (up to 3), Mercedes V-Class (up to 7), minibus (up to 8 seats), motorcoach (approx. 50 seats)
 - Indicative rates, in EUR: minibus approx. €350/day; motorcoach approx. €600/day; limousines and cars with chauffeur quoted per trip

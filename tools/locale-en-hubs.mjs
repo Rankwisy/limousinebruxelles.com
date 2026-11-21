@@ -118,7 +118,8 @@ export const HUBS = {
     contactTitle: 'Tell us about your trip',
     contactIntro: 'The more precise your request, the more precise our quote. Give us the date, the pickup location, the destination, the number of passengers and the vehicle you have in mind.',
     cards: [
-      ['envelope', 'By email', 'Write to us directly — we answer every enquiry, in English.'],
+      ['phone', 'By phone', 'Call us for an urgent booking or a quick question. We answer in English.', 'tel'],
+      ['envelope', 'By email', 'Write to us directly — we answer every enquiry, in English.', 'mail'],
       ['clock', 'Response time', 'We answer quote requests within one business day, and seven days a week for urgent enquiries.'],
       ['map-location-dot', 'Where we operate', 'Brussels and its 19 municipalities, all of Belgium, and neighboring countries on request.'],
     ],
@@ -126,7 +127,7 @@ export const HUBS = {
       ['What details do you need for a quote?', 'The preferred date, the pickup location, the destination, the number of passengers and the type of vehicle you have in mind. Add timings, luggage count and the occasion if you can: the quote will be sharper for it.'],
       ['How soon will I get a reply?', 'Within one business day. For an urgent request, say so in your message.'],
       ['Is the quote free?', 'Yes, the quote is free and carries no obligation.'],
-      ['How can I reach you?', 'Through the form on this page or directly by email. All bookings and quotes are handled by email, in English or French.'],
+      ['How can I reach you?', 'By phone on (+32) 48 900 15 30, through the form on this page, or directly by email. For anything urgent, phoning is fastest. We answer in English, French and Spanish.'],
       ['Can I book from the United States before I travel?', 'Yes. Most of our international clients book by email weeks ahead of arrival. Send us your flight details and itinerary and we will confirm everything in writing before you fly.'],
     ],
     relatedTitle: 'Our services',

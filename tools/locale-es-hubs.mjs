@@ -118,7 +118,8 @@ export const HUBS = {
     contactTitle: 'Cuéntenos su viaje',
     contactIntro: 'Cuanto más precisa sea su solicitud, más preciso será nuestro presupuesto. Indíquenos la fecha, el lugar de recogida, el destino, el número de pasajeros y el vehículo que tiene en mente.',
     cards: [
-      ['envelope', 'Por correo electrónico', 'Escríbanos directamente: respondemos a todas las consultas, también en español.'],
+      ['phone', 'Por teléfono', 'Llámenos para una reserva urgente o una consulta rápida. Le atendemos en español.', 'tel'],
+      ['envelope', 'Por correo electrónico', 'Escríbanos directamente: respondemos a todas las consultas, también en español.', 'mail'],
       ['clock', 'Plazo de respuesta', 'Respondemos a las solicitudes de presupuesto en un día laborable, y los siete días de la semana si es urgente.'],
       ['map-location-dot', 'Dónde trabajamos', 'Bruselas y sus 19 municipios, toda Bélgica y, bajo petición, los países vecinos.'],
     ],
@@ -126,7 +127,7 @@ export const HUBS = {
       ['¿Qué datos necesitan para hacer un presupuesto?', 'La fecha preferida, el lugar de recogida, el destino, el número de pasajeros y el tipo de vehículo que tiene en mente. Si puede, añada horarios, número de maletas y el motivo del viaje: el presupuesto será más preciso.'],
       ['¿Cuándo recibiré una respuesta?', 'En un día laborable. Si su solicitud es urgente, indíquelo en el mensaje.'],
       ['¿El presupuesto es gratuito?', 'Sí, el presupuesto es gratuito y sin compromiso.'],
-      ['¿Cómo puedo contactar con ustedes?', 'Mediante el formulario de esta página o directamente por correo electrónico. Todas las reservas y presupuestos se gestionan por correo, en español, inglés o francés.'],
+      ['¿Cómo puedo contactar con ustedes?', 'Por teléfono en el (+32) 48 900 15 30, mediante el formulario de esta página o directamente por correo electrónico. Si es urgente, lo más rápido es llamar. Le atendemos en español, inglés o francés.'],
       ['¿Puedo reservar desde España antes de viajar?', 'Sí. La mayoría de nuestros clientes internacionales reservan por correo con semanas de antelación. Envíenos los datos de su vuelo y su itinerario y se lo confirmaremos todo por escrito antes de que salga.'],
     ],
     relatedTitle: 'Nuestros servicios',

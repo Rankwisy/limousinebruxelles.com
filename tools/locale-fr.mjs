@@ -48,6 +48,7 @@ export default {
     rates: 'Tarifs',
     contact: 'Contact',
     quote: 'Demander un devis',
+    call: 'Appeler',
     allServices: 'Tous nos services',
     allFleet: 'Toute la flotte',
     overview: 'Vue d’ensemble',
@@ -70,13 +71,14 @@ export default {
 
   footer: {
     blurb: 'Location de limousines, voitures avec chauffeur, minivans, minibus et autocars à Bruxelles et partout en Belgique. Des chauffeurs expérimentés, des véhicules haut de gamme, un service sur mesure.',
-    note: 'Réservations et devis exclusivement par e-mail — réponse rapide, 7 jours sur 7.',
+    note: 'Réservations et devis par téléphone ou par e-mail — réponse rapide, 7 jours sur 7.',
     colServices: 'Services',
     colFleet: 'Notre flotte',
     colInfo: 'Informations',
     infoLinks: [['drivers', 'Nos chauffeurs'], ['rates', 'Tarifs indicatifs'], ['contact', 'Demander un devis'], ['legal', 'Mentions légales'], ['privacy', 'Politique de confidentialité']],
     rights: 'Bruxelles, Belgique. Tous droits réservés.',
     barLinks: [['legal', 'Mentions légales'], ['privacy', 'Confidentialité'], ['contact', 'Contact']],
+    dockCall: 'Appeler',
     dockWrite: 'Nous écrire',
     dockQuote: 'Devis gratuit',
   },
@@ -261,6 +263,7 @@ export default {
     title: 'Demandez votre devis personnalisé',
     intro: 'Décrivez-nous votre déplacement : nous vous répondons avec une proposition claire et le véhicule le plus adapté à votre groupe.',
     checks: ['Réponse sous 24 h ouvrées', 'Devis gratuit et sans engagement', 'Conseil sur le véhicule le plus adapté', 'Service pour particuliers et entreprises'],
+    phoneLabel: 'Appelez-nous directement',
     mailLabel: 'Écrivez-nous directement',
   },
 

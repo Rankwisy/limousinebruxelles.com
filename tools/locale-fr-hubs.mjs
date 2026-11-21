@@ -117,7 +117,8 @@ export const HUBS = {
     contactTitle: 'Parlez-nous de votre déplacement',
     contactIntro: 'Plus votre demande est précise, plus notre devis le sera. Indiquez la date, le lieu de départ, la destination, le nombre de passagers et le type de véhicule souhaité.',
     cards: [
-      ['envelope', 'Par e-mail', 'Écrivez-nous directement, nous répondons à toutes les demandes.'],
+      ['phone', 'Par téléphone', 'Appelez-nous pour une réservation urgente ou une question rapide.', 'tel'],
+      ['envelope', 'Par e-mail', 'Écrivez-nous directement, nous répondons à toutes les demandes.', 'mail'],
       ['clock', 'Délai de réponse', 'Nous répondons aux demandes de devis sous 24 h ouvrées, 7 jours sur 7 pour les demandes urgentes.'],
       ['map-location-dot', 'Zone d’intervention', 'Bruxelles et ses 19 communes, toute la Belgique, et les pays limitrophes sur demande.'],
     ],
@@ -125,7 +126,7 @@ export const HUBS = {
       ['Quelles informations dois-je fournir pour obtenir un devis&nbsp;?', 'La date souhaitée, le lieu de départ, la destination, le nombre de passagers et le type de véhicule envisagé. Ajoutez les horaires, le nombre de bagages et l’occasion si vous le pouvez&nbsp;: le devis n’en sera que plus précis.'],
       ['Sous quel délai recevrai-je une réponse&nbsp;?', 'Sous 24 h ouvrées. Pour une demande urgente, précisez-le dans votre message.'],
       ['Le devis est-il gratuit&nbsp;?', 'Oui, le devis est gratuit et sans engagement.'],
-      ['Par quel moyen puis-je vous contacter&nbsp;?', 'Par le formulaire de cette page ou directement par e-mail. Toutes nos réservations et tous nos devis sont traités par e-mail.'],
+      ['Par quel moyen puis-je vous contacter&nbsp;?', 'Par téléphone au (+32) 48 900 15 30, par le formulaire de cette page, ou directement par e-mail. Pour une demande urgente, le téléphone reste le plus rapide.'],
     ],
     relatedTitle: 'Nos prestations',
     title: 'Contact et Devis | Aurum — Limousine Bruxelles',

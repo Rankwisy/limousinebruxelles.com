@@ -5,9 +5,17 @@
 Site vitrine statique (HTML/CSS/JS, sans framework ni dépendance) pour **Aurum — Limousine Bruxelles** :
 location de limousines, voitures avec chauffeur, minivans, minibus et autocars à Bruxelles et en Belgique.
 
-Bilingue : **français (fr-BE)** à la racine, **anglais américain (en-US)** sous `/en/`.
-Contact unique : **info@limousinebruxelles.com**
-(aucun numéro de téléphone ni adresse postale n'est publié).
+Trilingue : **français (fr-BE)** à la racine, **anglais américain (en-US)** sous `/en/`,
+**espagnol (es-ES)** sous `/es/`.
+
+Contacts, identiques dans les trois langues :
+**(+32) 48 900 15 30** et **info@limousinebruxelles.com**.
+Aucune adresse postale n'est publiée.
+
+> Les deux sont définis une seule fois dans `tools/site.mjs` : `phone` pour l'affichage,
+> `phoneHref` au format E.164 pour les liens `tel:` et schema.org. Les modifier là
+> les met à jour partout (barre supérieure, pied de page, barre mobile, page contact,
+> bandeaux d'appel à l'action, JSON-LD et `llms.txt`).
 
 ## Langues
 

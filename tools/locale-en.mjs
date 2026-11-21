@@ -48,6 +48,7 @@ export default {
     rates: 'Rates',
     contact: 'Contact',
     quote: 'Get a quote',
+    call: 'Call us',
     allServices: 'All our services',
     allFleet: 'The whole fleet',
     overview: 'Overview',
@@ -70,13 +71,14 @@ export default {
 
   footer: {
     blurb: 'Limousine, private chauffeur, minivan, minibus and motorcoach rental with driver in Brussels and throughout Belgium. Experienced chauffeurs, premium vehicles, service built around your itinerary.',
-    note: 'Bookings and quotes by email only — fast reply, seven days a week.',
+    note: 'Bookings and quotes by phone or email — fast reply, seven days a week.',
     colServices: 'Services',
     colFleet: 'Our fleet',
     colInfo: 'Information',
     infoLinks: [['drivers', 'Our chauffeurs'], ['rates', 'Indicative rates'], ['contact', 'Request a quote'], ['legal', 'Legal notice'], ['privacy', 'Privacy policy']],
     rights: 'Brussels, Belgium. All rights reserved.',
     barLinks: [['legal', 'Legal notice'], ['privacy', 'Privacy'], ['contact', 'Contact']],
+    dockCall: 'Call',
     dockWrite: 'Email us',
     dockQuote: 'Free quote',
   },
@@ -261,6 +263,7 @@ export default {
     title: 'Request your personalized quote',
     intro: 'Tell us about your trip: we will reply with a clear proposal and the vehicle best suited to your group.',
     checks: ['Reply within one business day', 'Free quote, no obligation', 'Advice on the best-suited vehicle', 'For private clients and companies'],
+    phoneLabel: 'Call us directly',
     mailLabel: 'Email us directly',
   },
 

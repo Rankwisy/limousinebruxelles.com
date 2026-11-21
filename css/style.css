@@ -524,7 +524,7 @@ table.cmp tbody tr:hover { background: var(--bone); }
 .foot ul li { margin-bottom: 11px; }
 .foot ul a { font-size: .89rem; color: var(--on-dark-2); transition: color .25s, padding-left .25s; }
 .foot ul a:hover { color: var(--gold); padding-left: 5px; }
-.foot-mail { display: inline-flex; align-items: center; gap: 11px; color: var(--gold); font-size: .95rem; margin-top: 6px; word-break: break-all; }
+.foot-mail { display: flex; align-items: center; gap: 11px; color: var(--gold); font-size: .95rem; margin-top: 6px; word-break: break-all; }
 .foot-mail:hover { text-decoration: underline; text-underline-offset: 3px; }
 .foot-note { font-size: .82rem; color: var(--on-dark-3); margin-top: 16px; line-height: 1.6; }
 .foot-bar { margin-top: clamp(44px, 6vw, 66px); border-top: 1px solid var(--line-dark); padding: 24px 0 30px; }
@@ -535,19 +535,23 @@ table.cmp tbody tr:hover { background: var(--bone); }
 /* ---- 21. CTA MOBILE FIXE ---- */
 .dock {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 880;
-  display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+  /* S'adapte au nombre de boutons (appel / e-mail / devis). */
+  display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 1px;
   background: var(--line-dark); border-top: 1px solid var(--line-dark);
   transform: translateY(105%); transition: transform .35s var(--ease);
 }
 .dock.show { transform: translateY(0); }
 .dock a {
-  display: flex; align-items: center; justify-content: center; gap: 9px;
-  padding: 15px 10px; font-size: .78rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 15px 6px; font-size: .72rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase;
+  background: var(--ink-2); color: var(--on-dark); min-height: 52px;
 }
-.dock a:first-child { background: var(--ink-2); color: var(--on-dark); }
+.dock a.dock-call { color: var(--gold); }
 .dock a:last-child { background: var(--gold); color: var(--ink); }
+@media (max-width: 380px) { .dock a { font-size: .66rem; letter-spacing: .04em; gap: 6px; } }
 @media (min-width: 1024px) { .dock { display: none; } }
-@media (max-width: 1023px) { body.has-dock { padding-bottom: 54px; } }
+/* Marge basse : la barre fixe peut passer sur deux lignes selon la langue. */
+@media (max-width: 1023px) { body.has-dock { padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); } }
 
 /* ---- 22. PROSE (pages légales) ---- */
 .prose { max-width: 780px; }

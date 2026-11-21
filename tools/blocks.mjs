@@ -211,6 +211,10 @@ export function contactSection(L, { title, intro, subject } = {}) {
             ${c.checks.map((x) => `<li><i class="fas fa-check" aria-hidden="true"></i> ${x}</li>`).join('\n            ')}
           </ul>
           <div class="quote-mail">
+            <i class="fas fa-phone" aria-hidden="true"></i>
+            <div><span>${c.phoneLabel}</span><a href="tel:${SITE.phoneHref}">${SITE.phone}</a></div>
+          </div>
+          <div class="quote-mail">
             <i class="fas fa-envelope" aria-hidden="true"></i>
             <div><span>${c.mailLabel}</span><a href="mailto:${SITE.email}">${SITE.email}</a></div>
           </div>
