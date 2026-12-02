@@ -1,8 +1,8 @@
 /**
- * Générateur du site statique limousinebruxelles.com (fr-BE à la racine, en-US sous /en/, es-ES sous /es/).
+ * Générateur du site statique limousinebruxelles.com (en-US à la racine, fr-BE sous /fr/, es-ES sous /es/).
  * Usage : node tools/build.mjs
  */
-import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync, readdirSync, rmSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -28,11 +28,33 @@ SITE.v = { css: fingerprint('css/style.css'), js: fingerprint('js/main.js') };
 
 /* ---- Pages ---- */
 const all = [];
+const written = new Set();
 for (const L of LOCALES) {
   for (const p of pagesFor(L)) {
-    write(`${L.base}${p.slug}`, p.html);
+    const rel = `${L.base}${p.slug}`;
+    write(rel, p.html);
+    written.add(rel.replace(/\\/g, '/'));
     all.push(p);
   }
+}
+
+/* ---- Nettoyage ----
+   Les pages générées changent d'emplacement quand une langue change de dossier.
+   Sans balayage, les anciens fichiers restent et sont servis en double.
+   On supprime donc tout .html de l'arborescence de sortie qui n'a pas été
+   écrit par ce build. */
+const OUT_DIRS = ['', ...LOCALES.map((L) => L.base.replace(/\/$/, '')).filter(Boolean)];
+const stale = [];
+for (const d of new Set([...OUT_DIRS, 'en', 'fr', 'es'])) {
+  const dir = join(ROOT, d);
+  if (!existsSync(dir)) continue;
+  for (const f of readdirSync(dir)) {
+    if (!f.endsWith('.html')) continue;
+    const rel = d ? `${d}/${f}` : f;
+    if (!written.has(rel)) { rmSync(join(ROOT, rel)); stale.push(rel); }
+  }
+  // dossier de langue devenu vide (ex. /en/ après passage de l'anglais à la racine)
+  if (d && existsSync(dir) && readdirSync(dir).length === 0) { rmSync(dir, { recursive: true }); stale.push(`${d}/`); }
 }
 
 /* ---- sitemap.xml (avec alternates hreflang) ---- */
@@ -92,9 +114,9 @@ const en = LOCALES.find((L) => L.code === 'en');
 const fr = LOCALES.find((L) => L.code === 'fr');
 const es = LOCALES.find((L) => L.code === 'es');
 const esLinks = [...es.landings, ...es.vehicles]
-  .map((d) => `- [${d.serviceName}](${SITE.domain}/es/${d.slug}): ${d.sub}`).join('\n');
+  .map((d) => `- [${d.serviceName}](${SITE.domain}/${es.base}${d.slug}): ${d.sub}`).join('\n');
 const enLinks = [...en.landings, ...en.vehicles]
-  .map((d) => `- [${d.serviceName}](${SITE.domain}/en/${d.slug}): ${d.sub}`).join('\n');
+  .map((d) => `- [${d.serviceName}](${SITE.domain}/${en.base}${d.slug}): ${d.sub}`).join('\n');
 
 write('llms.txt', `# ${SITE.name}
 
@@ -120,12 +142,12 @@ write('llms.txt', `# ${SITE.name}
 
 ## English pages
 
-- [Home — bus, minibus and limousine rental with chauffeur in Brussels](${SITE.domain}/en/)
-- [Services](${SITE.domain}/en/${en.slugs.services})
-- [Fleet](${SITE.domain}/en/${en.slugs.fleet})
-- [Chauffeurs](${SITE.domain}/en/${en.slugs.drivers})
-- [Rates](${SITE.domain}/en/${en.slugs.rates})
-- [Contact and quote](${SITE.domain}/en/${en.slugs.contact})
+- [Home — bus, minibus and limousine rental with chauffeur in Brussels](${SITE.domain}/${en.base})
+- [Services](${SITE.domain}/${en.base}${en.slugs.services})
+- [Fleet](${SITE.domain}/${en.base}${en.slugs.fleet})
+- [Chauffeurs](${SITE.domain}/${en.base}${en.slugs.drivers})
+- [Rates](${SITE.domain}/${en.base}${en.slugs.rates})
+- [Contact and quote](${SITE.domain}/${en.base}${en.slugs.contact})
 ${enLinks}
 
 ## French pages
@@ -138,12 +160,12 @@ ${enLinks}
 
 ## Spanish pages (español, España)
 
-- [Inicio: alquiler de autocar, minibús y limusina con chófer en Bruselas](${SITE.domain}/es/)
-- [Servicios](${SITE.domain}/es/${es.slugs.services})
-- [Flota](${SITE.domain}/es/${es.slugs.fleet})
-- [Chóferes](${SITE.domain}/es/${es.slugs.drivers})
-- [Tarifas](${SITE.domain}/es/${es.slugs.rates})
-- [Contacto y presupuesto](${SITE.domain}/es/${es.slugs.contact})
+- [Inicio: alquiler de autocar, minibús y limusina con chófer en Bruselas](${SITE.domain}/${es.base})
+- [Servicios](${SITE.domain}/${es.base}${es.slugs.services})
+- [Flota](${SITE.domain}/${es.base}${es.slugs.fleet})
+- [Chóferes](${SITE.domain}/${es.base}${es.slugs.drivers})
+- [Tarifas](${SITE.domain}/${es.base}${es.slugs.rates})
+- [Contacto y presupuesto](${SITE.domain}/${es.base}${es.slugs.contact})
 ${esLinks}
 `);
 
@@ -188,62 +210,75 @@ write('_headers', `/*
 
 /* ---- Redirections ---- */
 const frS = fr.slugs, enS = en.slugs, esS = es.slugs;
+const pad = (s, n = 36) => s.padEnd(n);
+
+// Déménagement du français : la racine est passée à l'anglais, le français
+// vit sous /fr/. Une 301 par page, générée depuis la liste réelle des pages
+// pour qu'aucune URL indexée ne se perde.
+const frMoved = all
+  .filter((p) => p.locale.code === 'fr' && p.slug !== 'index.html')
+  .map((p) => `${pad('/' + p.slug, 42)} /fr/${p.slug}  301!`)
+  .join('\n');
+
 write('_redirects', `# limousinebruxelles.be = vitrine française, l'adresse reste en .be
 # L'ordre compte : Netlify applique la première règle qui correspond.
 # 1. www -> apex, pour n'avoir qu'une seule forme du domaine
 http://www.limousinebruxelles.be/*   https://limousinebruxelles.be/:splat     301!
 https://www.limousinebruxelles.be/*  https://limousinebruxelles.be/:splat     301!
-# 2. l'anglais et l'espagnol n'ont rien à faire sur le .be : renvoi vers .com
-https://limousinebruxelles.be/en/*   https://limousinebruxelles.com/en/:splat 301!
+# 2. anglais et espagnol vivent sur le .com, pas sur le .be
+https://limousinebruxelles.be/en/*   https://limousinebruxelles.com/:splat    301!
 https://limousinebruxelles.be/es/*   https://limousinebruxelles.com/es/:splat 301!
-# 3. http -> https sur le .be
+# 3. le .be est déjà français : /fr/ y serait redondant
+https://limousinebruxelles.be/fr/*   https://limousinebruxelles.be/:splat     301!
+# 4. http -> https sur le .be
 http://limousinebruxelles.be/*       https://limousinebruxelles.be/:splat     301!
-# 4. tout le reste : réécriture (200), le visiteur reste sur .be et voit le français
-#    Les balises canonical continuent de désigner .com : c'est .com qui est indexé,
+# 5. tout le reste : réécriture (200) vers /fr/, le visiteur reste sur .be
+#    Les balises canonical désignent .com : c'est .com qui est indexé,
 #    le .be est une vitrine, sans contenu dupliqué aux yeux de Google.
-https://limousinebruxelles.be/*      /:splat                                  200
+https://limousinebruxelles.be/*      /fr/:splat                               200
 
-# Anciennes URL WordPress -> nouvelles pages françaises
-/home                              /                                        301!
-/index.php                         /                                        301!
-/services                          /${frS.services}                         301!
-/nos-services                      /${frS.services}                         301!
-/flotte                            /${frS.fleet}                            301!
-/notre-flotte                      /${frS.fleet}                            301!
-/vehicules                         /${frS.fleet}                            301!
-/chauffeurs                        /${frS.drivers}                          301!
-/nos-chauffeurs                    /${frS.drivers}                          301!
-/tarifs                            /${frS.rates}                            301!
-/prix                              /${frS.rates}                            301!
-/contact                           /${frS.contact}                          301!
-/devis                             /${frS.contact}                          301!
-/limousine                         /${frS.svcLimo}                          301!
-/chauffeur-prive                   /${frS.svcChauffeur}                     301!
-/minibus                           /${frS.vehMinibus}                       301!
-/autocar                           /${frS.vehCoach}                         301!
-/bus                               /${frS.vehCoach}                         301!
-/mariage                           /${frS.svcWedding}                       301!
-/aeroport                          /${frS.svcAirport}                       301!
-/navette-aeroport                  /${frS.svcAirport}                       301!
-/vip                               /${frS.svcVip}                           301!
-/evenements                        /${frS.svcEvent}                         301!
-/mentions-legales                  /${frS.legal}                            301!
-/politique-de-confidentialite      /${frS.privacy}                          301!
+# Déménagement : le français quitte la racine pour /fr/
+${frMoved}
 
-# Raccourcis anglais
-# NE PAS ajouter de règle « /en -> /en/ » : Netlify considère /en et /en/ comme
-# le même chemin, la règle se déclenche donc sur sa propre cible et boucle en 301.
-# /en/ est servi nativement depuis /en/index.html.
-/english                           /en/                                     301!
-/en/bus-rental                     /en/${enS.vehCoach}                      301!
-/en/airport-transfer               /en/${enS.svcAirport}                    301!
+# Déménagement : l'anglais quitte /en/ pour la racine
+# (après les raccourcis /en/... ci-dessous, sinon le joker les avalerait)
+/en/bus-rental                     /${enS.vehCoach}                         301!
+/en/airport-transfer               /${enS.svcAirport}                       301!
+/en/*                              /:splat                                  301!
 
-# Raccourcis espagnols (même remarque : pas de règle « /es -> /es/ »)
+# Anciennes URL WordPress -> pages françaises correspondantes
+/home                              /fr/                                     301!
+/index.php                         /fr/                                     301!
+/services                          /fr/${frS.services}                      301!
+/nos-services                      /fr/${frS.services}                      301!
+/flotte                            /fr/${frS.fleet}                         301!
+/notre-flotte                      /fr/${frS.fleet}                         301!
+/vehicules                         /fr/${frS.fleet}                         301!
+/chauffeurs                        /fr/${frS.drivers}                       301!
+/nos-chauffeurs                    /fr/${frS.drivers}                       301!
+/tarifs                            /fr/${frS.rates}                         301!
+/prix                              /fr/${frS.rates}                         301!
+/devis                             /fr/${frS.contact}                       301!
+/limousine                         /fr/${frS.svcLimo}                       301!
+/chauffeur-prive                   /fr/${frS.svcChauffeur}                  301!
+/minibus                           /fr/${frS.vehMinibus}                    301!
+/autocar                           /fr/${frS.vehCoach}                      301!
+/bus                               /fr/${frS.vehCoach}                      301!
+/mariage                           /fr/${frS.svcWedding}                    301!
+/aeroport                          /fr/${frS.svcAirport}                    301!
+/navette-aeroport                  /fr/${frS.svcAirport}                    301!
+/vip                               /fr/${frS.svcVip}                        301!
+/evenements                        /fr/${frS.svcEvent}                      301!
+
+# Raccourcis par langue
+/english                           /                                        301!
+/francais                          /fr/                                     301!
 /espanol                           /es/                                     301!
 /es/alquiler-autobus-belgica       /es/${esS.vehCoach}                      301!
 /es/traslado-aeropuerto            /es/${esS.svcAirport}                    301!
 `);
 
+if (stale.length) console.log('✖ ' + stale.length + ' fichier(s) obsolete(s) supprime(s) : ' + stale.slice(0,6).join(', ') + (stale.length>6?' …':''));
 const indexable = all.filter((p) => !p.noindex).length;
 console.log(`✔ ${all.length} pages générées (${LOCALES.map((L) => `${L.code}: ${pagesFor(L).length}`).join(', ')})`);
 console.log(`✔ sitemap.xml — ${indexable} URL indexables avec alternates hreflang`);

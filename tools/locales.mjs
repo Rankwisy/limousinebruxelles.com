@@ -29,7 +29,8 @@ es.hubs = esHubs;
 /** Préfixe pour remonter à la racine depuis une page de cette langue. */
 for (const L of [fr, en, es]) L.up = L.base ? '../' : '';
 
-export const LOCALES = [fr, en, es];
+// L'ordre fixe le x-default : l'anglais en premier.
+export const LOCALES = [en, fr, es];
 export const BY_CODE = { fr, en, es };
 
 /** Lien vers une page de la même langue. */

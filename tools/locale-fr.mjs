@@ -7,7 +7,7 @@ export default {
   code: 'fr',
   lang: 'fr-BE',
   ogLocale: 'fr_BE',
-  base: '',                    // servi à la racine
+  base: 'fr/',                 // l'anglais occupe désormais la racine
   label: 'Français',
   shortLabel: 'FR',
   flag: 'be',

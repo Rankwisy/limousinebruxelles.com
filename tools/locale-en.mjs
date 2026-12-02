@@ -7,7 +7,7 @@ export default {
   code: 'en',
   lang: 'en-US',
   ogLocale: 'en_US',
-  base: 'en/',
+  base: '',                    // langue principale, servie à la racine
   label: 'English',
   shortLabel: 'EN',
   flag: 'us',

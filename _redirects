@@ -3,52 +3,71 @@
 # 1. www -> apex, pour n'avoir qu'une seule forme du domaine
 http://www.limousinebruxelles.be/*   https://limousinebruxelles.be/:splat     301!
 https://www.limousinebruxelles.be/*  https://limousinebruxelles.be/:splat     301!
-# 2. l'anglais et l'espagnol n'ont rien à faire sur le .be : renvoi vers .com
-https://limousinebruxelles.be/en/*   https://limousinebruxelles.com/en/:splat 301!
+# 2. anglais et espagnol vivent sur le .com, pas sur le .be
+https://limousinebruxelles.be/en/*   https://limousinebruxelles.com/:splat    301!
 https://limousinebruxelles.be/es/*   https://limousinebruxelles.com/es/:splat 301!
-# 3. http -> https sur le .be
+# 3. le .be est déjà français : /fr/ y serait redondant
+https://limousinebruxelles.be/fr/*   https://limousinebruxelles.be/:splat     301!
+# 4. http -> https sur le .be
 http://limousinebruxelles.be/*       https://limousinebruxelles.be/:splat     301!
-# 4. tout le reste : réécriture (200), le visiteur reste sur .be et voit le français
-#    Les balises canonical continuent de désigner .com : c'est .com qui est indexé,
+# 5. tout le reste : réécriture (200) vers /fr/, le visiteur reste sur .be
+#    Les balises canonical désignent .com : c'est .com qui est indexé,
 #    le .be est une vitrine, sans contenu dupliqué aux yeux de Google.
-https://limousinebruxelles.be/*      /:splat                                  200
+https://limousinebruxelles.be/*      /fr/:splat                               200
 
-# Anciennes URL WordPress -> nouvelles pages françaises
-/home                              /                                        301!
-/index.php                         /                                        301!
-/services                          /nos-services.html                         301!
-/nos-services                      /nos-services.html                         301!
-/flotte                            /notre-flotte.html                            301!
-/notre-flotte                      /notre-flotte.html                            301!
-/vehicules                         /notre-flotte.html                            301!
-/chauffeurs                        /nos-chauffeurs.html                          301!
-/nos-chauffeurs                    /nos-chauffeurs.html                          301!
-/tarifs                            /tarifs.html                            301!
-/prix                              /tarifs.html                            301!
-/contact                           /contact.html                          301!
-/devis                             /contact.html                          301!
-/limousine                         /limousine-avec-chauffeur-bruxelles.html                          301!
-/chauffeur-prive                   /chauffeur-prive-bruxelles.html                     301!
-/minibus                           /location-minibus-bruxelles.html                       301!
-/autocar                           /location-autocar-belgique.html                         301!
-/bus                               /location-autocar-belgique.html                         301!
-/mariage                           /transport-mariage-bruxelles.html                       301!
-/aeroport                          /transfert-aeroport-bruxelles.html                       301!
-/navette-aeroport                  /transfert-aeroport-bruxelles.html                       301!
-/vip                               /transport-vip-bruxelles.html                           301!
-/evenements                        /transport-evenement-bruxelles.html                         301!
-/mentions-legales                  /mentions-legales.html                            301!
-/politique-de-confidentialite      /politique-de-confidentialite.html                          301!
+# Déménagement : le français quitte la racine pour /fr/
+/nos-services.html                         /fr/nos-services.html  301!
+/notre-flotte.html                         /fr/notre-flotte.html  301!
+/nos-chauffeurs.html                       /fr/nos-chauffeurs.html  301!
+/tarifs.html                               /fr/tarifs.html  301!
+/contact.html                              /fr/contact.html  301!
+/merci.html                                /fr/merci.html  301!
+/chauffeur-prive-bruxelles.html            /fr/chauffeur-prive-bruxelles.html  301!
+/limousine-avec-chauffeur-bruxelles.html   /fr/limousine-avec-chauffeur-bruxelles.html  301!
+/transfert-aeroport-bruxelles.html         /fr/transfert-aeroport-bruxelles.html  301!
+/transport-mariage-bruxelles.html          /fr/transport-mariage-bruxelles.html  301!
+/transport-vip-bruxelles.html              /fr/transport-vip-bruxelles.html  301!
+/transport-evenement-bruxelles.html        /fr/transport-evenement-bruxelles.html  301!
+/mercedes-classe-v-avec-chauffeur.html     /fr/mercedes-classe-v-avec-chauffeur.html  301!
+/mercedes-classe-s-avec-chauffeur.html     /fr/mercedes-classe-s-avec-chauffeur.html  301!
+/location-minibus-bruxelles.html           /fr/location-minibus-bruxelles.html  301!
+/location-autocar-belgique.html            /fr/location-autocar-belgique.html  301!
+/mentions-legales.html                     /fr/mentions-legales.html  301!
+/politique-de-confidentialite.html         /fr/politique-de-confidentialite.html  301!
 
-# Raccourcis anglais
-# NE PAS ajouter de règle « /en -> /en/ » : Netlify considère /en et /en/ comme
-# le même chemin, la règle se déclenche donc sur sa propre cible et boucle en 301.
-# /en/ est servi nativement depuis /en/index.html.
-/english                           /en/                                     301!
-/en/bus-rental                     /en/bus-rental-belgium.html                      301!
-/en/airport-transfer               /en/brussels-airport-transfer.html                    301!
+# Déménagement : l'anglais quitte /en/ pour la racine
+# (après les raccourcis /en/... ci-dessous, sinon le joker les avalerait)
+/en/bus-rental                     /bus-rental-belgium.html                         301!
+/en/airport-transfer               /brussels-airport-transfer.html                       301!
+/en/*                              /:splat                                  301!
 
-# Raccourcis espagnols (même remarque : pas de règle « /es -> /es/ »)
+# Anciennes URL WordPress -> pages françaises correspondantes
+/home                              /fr/                                     301!
+/index.php                         /fr/                                     301!
+/services                          /fr/nos-services.html                      301!
+/nos-services                      /fr/nos-services.html                      301!
+/flotte                            /fr/notre-flotte.html                         301!
+/notre-flotte                      /fr/notre-flotte.html                         301!
+/vehicules                         /fr/notre-flotte.html                         301!
+/chauffeurs                        /fr/nos-chauffeurs.html                       301!
+/nos-chauffeurs                    /fr/nos-chauffeurs.html                       301!
+/tarifs                            /fr/tarifs.html                         301!
+/prix                              /fr/tarifs.html                         301!
+/devis                             /fr/contact.html                       301!
+/limousine                         /fr/limousine-avec-chauffeur-bruxelles.html                       301!
+/chauffeur-prive                   /fr/chauffeur-prive-bruxelles.html                  301!
+/minibus                           /fr/location-minibus-bruxelles.html                    301!
+/autocar                           /fr/location-autocar-belgique.html                      301!
+/bus                               /fr/location-autocar-belgique.html                      301!
+/mariage                           /fr/transport-mariage-bruxelles.html                    301!
+/aeroport                          /fr/transfert-aeroport-bruxelles.html                    301!
+/navette-aeroport                  /fr/transfert-aeroport-bruxelles.html                    301!
+/vip                               /fr/transport-vip-bruxelles.html                        301!
+/evenements                        /fr/transport-evenement-bruxelles.html                      301!
+
+# Raccourcis par langue
+/english                           /                                        301!
+/francais                          /fr/                                     301!
 /espanol                           /es/                                     301!
 /es/alquiler-autobus-belgica       /es/alquiler-autocar-belgica.html                      301!
 /es/traslado-aeropuerto            /es/traslado-aeropuerto-bruselas.html                    301!

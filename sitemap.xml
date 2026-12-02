@@ -2,8 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://limousinebruxelles.com/</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/"/>
     <lastmod>2026-12-02</lastmod>
@@ -11,49 +11,49 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/nos-services.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/nos-services.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/services.html"/>
+    <loc>https://limousinebruxelles.com/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/nos-services.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/servicios.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/nos-services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/services.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/notre-flotte.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/notre-flotte.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/fleet.html"/>
+    <loc>https://limousinebruxelles.com/fleet.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/fleet.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/notre-flotte.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/flota.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/notre-flotte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/fleet.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/nos-chauffeurs.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/nos-chauffeurs.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/our-chauffeurs.html"/>
+    <loc>https://limousinebruxelles.com/our-chauffeurs.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/our-chauffeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/nos-chauffeurs.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/nuestros-choferes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/nos-chauffeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/our-chauffeurs.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/tarifs.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/tarifs.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/rates.html"/>
+    <loc>https://limousinebruxelles.com/rates.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/rates.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/tarifs.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/tarifas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/tarifs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/rates.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/contact.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/contacto.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/contact.html"/>
     <lastmod>2026-12-02</lastmod>
@@ -61,129 +61,129 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/chauffeur-prive-bruxelles.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/chauffeur-prive-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/private-chauffeur-brussels.html"/>
+    <loc>https://limousinebruxelles.com/private-chauffeur-brussels.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/private-chauffeur-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/chauffeur-prive-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/chofer-privado-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/chauffeur-prive-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/private-chauffeur-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/limousine-avec-chauffeur-bruxelles.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/limousine-avec-chauffeur-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/limousine-service-brussels.html"/>
+    <loc>https://limousinebruxelles.com/limousine-service-brussels.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/limousine-service-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/limousine-avec-chauffeur-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/limusina-con-conductor-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/limousine-avec-chauffeur-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/limousine-service-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/transfert-aeroport-bruxelles.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transfert-aeroport-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/brussels-airport-transfer.html"/>
+    <loc>https://limousinebruxelles.com/brussels-airport-transfer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/brussels-airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transfert-aeroport-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/traslado-aeropuerto-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transfert-aeroport-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/brussels-airport-transfer.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/transport-mariage-bruxelles.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transport-mariage-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/wedding-transportation-brussels.html"/>
+    <loc>https://limousinebruxelles.com/wedding-transportation-brussels.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/wedding-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transport-mariage-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/transporte-bodas-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transport-mariage-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/wedding-transportation-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/transport-vip-bruxelles.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transport-vip-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/vip-transportation-brussels.html"/>
+    <loc>https://limousinebruxelles.com/vip-transportation-brussels.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/vip-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transport-vip-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/transporte-vip-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transport-vip-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/vip-transportation-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/transport-evenement-bruxelles.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transport-evenement-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/group-event-transportation-brussels.html"/>
+    <loc>https://limousinebruxelles.com/group-event-transportation-brussels.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/group-event-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transport-evenement-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/transporte-grupos-eventos-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transport-evenement-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/group-event-transportation-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/mercedes-classe-v-avec-chauffeur.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/mercedes-classe-v-avec-chauffeur.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/mercedes-v-class-chauffeur.html"/>
+    <loc>https://limousinebruxelles.com/mercedes-v-class-chauffeur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/mercedes-v-class-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/mercedes-classe-v-avec-chauffeur.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/mercedes-clase-v-con-conductor.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-classe-v-avec-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-v-class-chauffeur.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/mercedes-classe-s-avec-chauffeur.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/mercedes-classe-s-avec-chauffeur.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/mercedes-s-class-chauffeur.html"/>
+    <loc>https://limousinebruxelles.com/mercedes-s-class-chauffeur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/mercedes-s-class-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/mercedes-classe-s-avec-chauffeur.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/mercedes-clase-s-con-conductor.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-classe-s-avec-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-s-class-chauffeur.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/location-minibus-bruxelles.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/location-minibus-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/minibus-rental-brussels.html"/>
+    <loc>https://limousinebruxelles.com/minibus-rental-brussels.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/minibus-rental-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/location-minibus-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/alquiler-minibus-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/location-minibus-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/minibus-rental-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/location-autocar-belgique.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/location-autocar-belgique.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/bus-rental-belgium.html"/>
+    <loc>https://limousinebruxelles.com/bus-rental-belgium.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/bus-rental-belgium.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/location-autocar-belgique.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/alquiler-autocar-belgica.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/location-autocar-belgique.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/bus-rental-belgium.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/mentions-legales.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/mentions-legales.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/legal-notice.html"/>
+    <loc>https://limousinebruxelles.com/legal-notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/mentions-legales.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/aviso-legal.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/legal-notice.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/politique-de-confidentialite.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/politique-de-confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/privacy-policy.html"/>
+    <loc>https://limousinebruxelles.com/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/politique-de-confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/politica-de-privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/politique-de-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/privacy-policy.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/"/>
+    <loc>https://limousinebruxelles.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/"/>
     <lastmod>2026-12-02</lastmod>
@@ -191,49 +191,49 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/services.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/nos-services.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/services.html"/>
+    <loc>https://limousinebruxelles.com/fr/nos-services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/nos-services.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/servicios.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/nos-services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/services.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/fleet.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/notre-flotte.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/fleet.html"/>
+    <loc>https://limousinebruxelles.com/fr/notre-flotte.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/fleet.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/notre-flotte.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/flota.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/notre-flotte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/fleet.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/our-chauffeurs.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/nos-chauffeurs.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/our-chauffeurs.html"/>
+    <loc>https://limousinebruxelles.com/fr/nos-chauffeurs.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/our-chauffeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/nos-chauffeurs.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/nuestros-choferes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/nos-chauffeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/our-chauffeurs.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/rates.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/tarifs.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/rates.html"/>
+    <loc>https://limousinebruxelles.com/fr/tarifs.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/rates.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/tarifs.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/tarifas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/tarifs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/rates.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/contact.html"/>
+    <loc>https://limousinebruxelles.com/fr/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/contact.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/contacto.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/contact.html"/>
     <lastmod>2026-12-02</lastmod>
@@ -241,129 +241,129 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/private-chauffeur-brussels.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/chauffeur-prive-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/private-chauffeur-brussels.html"/>
+    <loc>https://limousinebruxelles.com/fr/chauffeur-prive-bruxelles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/private-chauffeur-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/chauffeur-prive-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/chofer-privado-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/chauffeur-prive-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/private-chauffeur-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/limousine-service-brussels.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/limousine-avec-chauffeur-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/limousine-service-brussels.html"/>
+    <loc>https://limousinebruxelles.com/fr/limousine-avec-chauffeur-bruxelles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/limousine-service-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/limousine-avec-chauffeur-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/limusina-con-conductor-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/limousine-avec-chauffeur-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/limousine-service-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/brussels-airport-transfer.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transfert-aeroport-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/brussels-airport-transfer.html"/>
+    <loc>https://limousinebruxelles.com/fr/transfert-aeroport-bruxelles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/brussels-airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transfert-aeroport-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/traslado-aeropuerto-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transfert-aeroport-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/brussels-airport-transfer.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/wedding-transportation-brussels.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transport-mariage-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/wedding-transportation-brussels.html"/>
+    <loc>https://limousinebruxelles.com/fr/transport-mariage-bruxelles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/wedding-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transport-mariage-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/transporte-bodas-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transport-mariage-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/wedding-transportation-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/vip-transportation-brussels.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transport-vip-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/vip-transportation-brussels.html"/>
+    <loc>https://limousinebruxelles.com/fr/transport-vip-bruxelles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/vip-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transport-vip-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/transporte-vip-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transport-vip-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/vip-transportation-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/group-event-transportation-brussels.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transport-evenement-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/group-event-transportation-brussels.html"/>
+    <loc>https://limousinebruxelles.com/fr/transport-evenement-bruxelles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/group-event-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transport-evenement-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/transporte-grupos-eventos-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transport-evenement-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/group-event-transportation-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/mercedes-v-class-chauffeur.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/mercedes-classe-v-avec-chauffeur.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/mercedes-v-class-chauffeur.html"/>
+    <loc>https://limousinebruxelles.com/fr/mercedes-classe-v-avec-chauffeur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/mercedes-v-class-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/mercedes-classe-v-avec-chauffeur.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/mercedes-clase-v-con-conductor.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-classe-v-avec-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-v-class-chauffeur.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/mercedes-s-class-chauffeur.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/mercedes-classe-s-avec-chauffeur.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/mercedes-s-class-chauffeur.html"/>
+    <loc>https://limousinebruxelles.com/fr/mercedes-classe-s-avec-chauffeur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/mercedes-s-class-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/mercedes-classe-s-avec-chauffeur.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/mercedes-clase-s-con-conductor.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-classe-s-avec-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-s-class-chauffeur.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/minibus-rental-brussels.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/location-minibus-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/minibus-rental-brussels.html"/>
+    <loc>https://limousinebruxelles.com/fr/location-minibus-bruxelles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/minibus-rental-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/location-minibus-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/alquiler-minibus-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/location-minibus-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/minibus-rental-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/bus-rental-belgium.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/location-autocar-belgique.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/bus-rental-belgium.html"/>
+    <loc>https://limousinebruxelles.com/fr/location-autocar-belgique.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/bus-rental-belgium.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/location-autocar-belgique.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/alquiler-autocar-belgica.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/location-autocar-belgique.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/bus-rental-belgium.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/legal-notice.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/mentions-legales.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/legal-notice.html"/>
+    <loc>https://limousinebruxelles.com/fr/mentions-legales.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/mentions-legales.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/aviso-legal.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/legal-notice.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://limousinebruxelles.com/en/privacy-policy.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/politique-de-confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/privacy-policy.html"/>
+    <loc>https://limousinebruxelles.com/fr/politique-de-confidentialite.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/politique-de-confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/politica-de-privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/politique-de-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/privacy-policy.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/"/>
     <lastmod>2026-12-02</lastmod>
@@ -372,48 +372,48 @@
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/servicios.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/nos-services.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/services.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/nos-services.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/servicios.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/nos-services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/services.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/flota.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/notre-flotte.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/fleet.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/fleet.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/notre-flotte.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/flota.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/notre-flotte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/fleet.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/nuestros-choferes.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/nos-chauffeurs.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/our-chauffeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/our-chauffeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/nos-chauffeurs.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/nuestros-choferes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/nos-chauffeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/our-chauffeurs.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/tarifas.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/tarifs.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/rates.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/rates.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/tarifs.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/tarifas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/tarifs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/rates.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/contacto.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/contact.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/contacto.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/contact.html"/>
     <lastmod>2026-12-02</lastmod>
@@ -422,60 +422,60 @@
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/chofer-privado-bruselas.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/chauffeur-prive-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/private-chauffeur-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/private-chauffeur-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/chauffeur-prive-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/chofer-privado-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/chauffeur-prive-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/private-chauffeur-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/limusina-con-conductor-bruselas.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/limousine-avec-chauffeur-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/limousine-service-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/limousine-service-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/limousine-avec-chauffeur-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/limusina-con-conductor-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/limousine-avec-chauffeur-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/limousine-service-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/traslado-aeropuerto-bruselas.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transfert-aeroport-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/brussels-airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/brussels-airport-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transfert-aeroport-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/traslado-aeropuerto-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transfert-aeroport-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/brussels-airport-transfer.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/transporte-bodas-bruselas.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transport-mariage-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/wedding-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/wedding-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transport-mariage-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/transporte-bodas-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transport-mariage-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/wedding-transportation-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/transporte-vip-bruselas.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transport-vip-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/vip-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/vip-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transport-vip-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/transporte-vip-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transport-vip-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/vip-transportation-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/transporte-grupos-eventos-bruselas.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/transport-evenement-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/group-event-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/group-event-transportation-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/transport-evenement-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/transporte-grupos-eventos-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/transport-evenement-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/group-event-transportation-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -490,60 +490,60 @@
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/mercedes-clase-v-con-conductor.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/mercedes-classe-v-avec-chauffeur.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/mercedes-v-class-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/mercedes-v-class-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/mercedes-classe-v-avec-chauffeur.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/mercedes-clase-v-con-conductor.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-classe-v-avec-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-v-class-chauffeur.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/mercedes-clase-s-con-conductor.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/mercedes-classe-s-avec-chauffeur.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/mercedes-s-class-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/mercedes-s-class-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/mercedes-classe-s-avec-chauffeur.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/mercedes-clase-s-con-conductor.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-classe-s-avec-chauffeur.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mercedes-s-class-chauffeur.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/alquiler-minibus-bruselas.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/location-minibus-bruxelles.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/minibus-rental-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/minibus-rental-brussels.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/location-minibus-bruxelles.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/alquiler-minibus-bruselas.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/location-minibus-bruxelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/minibus-rental-brussels.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/alquiler-autocar-belgica.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/location-autocar-belgique.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/bus-rental-belgium.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/bus-rental-belgium.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/location-autocar-belgique.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/alquiler-autocar-belgica.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/location-autocar-belgique.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/bus-rental-belgium.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/aviso-legal.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/mentions-legales.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/mentions-legales.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/aviso-legal.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/legal-notice.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://limousinebruxelles.com/es/politica-de-privacidad.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/politique-de-confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/en/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://limousinebruxelles.com/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://limousinebruxelles.com/fr/politique-de-confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://limousinebruxelles.com/es/politica-de-privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/politique-de-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://limousinebruxelles.com/privacy-policy.html"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
