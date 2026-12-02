@@ -4,7 +4,7 @@
  * Génération : `node tools/build.mjs`
  */
 import { SITE, PHOTOS } from './site.mjs';
-import { LOCALES, link, crossLink, keyOf, absUrl, alternates as pageAlternates } from './locales.mjs';
+import { LOCALES, link, crossLink, keyOf, absUrl, publicUrl, alternates as pageAlternates } from './locales.mjs';
 
 export { SITE };
 
@@ -48,7 +48,8 @@ function langSwitcher(L, slug) {
   const key = keyOf(L, slug) || 'home';
   const items = LOCALES.map((o) => {
     const current = o.code === L.code;
-    const href = current ? link(L, key) : crossLink(L, o, key);
+    // URL absolue : le drapeau belge mène au .be, les autres au .com.
+    const href = publicUrl(o, o.slugs[key] || 'index.html');
     return `<a href="${href}" hreflang="${o.lang}" lang="${o.lang}"${current ? ' aria-current="true"' : ''}
             title="${esc(o.label)}" aria-label="${esc(o.label)}">${FLAGS[o.flag]}</a>`;
   }).join('\n        ');

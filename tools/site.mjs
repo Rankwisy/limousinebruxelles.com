@@ -3,6 +3,7 @@ export const SITE = {
   name: 'Aurum — Limousine Bruxelles',   // marque complète (lockup)
   brand: 'Aurum',                        // nom court, pour les textes courants
   domain: 'https://limousinebruxelles.com',
+  domainFr: 'https://limousinebruxelles.be',  // le français est servi sur le .be
   email: 'info@limousinebruxelles.com',
   phone: '(+32) 48 900 15 30',             // affichage, identique dans les trois langues
   phoneHref: '+32489001530',               // href tel: et schema.org (format E.164)

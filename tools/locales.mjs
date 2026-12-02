@@ -47,9 +47,20 @@ export function keyOf(L, slug) {
   return Object.keys(L.slugs).find((k) => L.slugs[k] === slug);
 }
 
-/** URL absolue canonique. */
+/** URL absolue canonique : toujours le .com, c'est elle que Google indexe. */
 export const absUrl = (L, slug) =>
   `https://limousinebruxelles.com/${L.base}${slug === 'index.html' ? '' : slug}`;
+
+/** URL publique montrée aux visiteurs, utilisée par le sélecteur de langue :
+ *  le français vit sur le .be, l'anglais et l'espagnol sur le .com.
+ *  Absolue à dessein : un lien relatif depuis le .be y resterait, et cliquer
+ *  « English » renvoyait vers la version française. */
+export function publicUrl(L, slug) {
+  const s = slug === 'index.html' ? '' : slug;
+  return L.code === 'fr'
+    ? `https://limousinebruxelles.be/${s}`
+    : `https://limousinebruxelles.com/${L.base}${s}`;
+}
 
 /** Versions hreflang d'une page : seules les langues qui la possèdent ; x-default = la première. */
 export function alternates(key) {
