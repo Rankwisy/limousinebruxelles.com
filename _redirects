@@ -1,10 +1,17 @@
-# Domaine secondaire limousinebruxelles.be -> domaine principal .com
-# Règles explicites : le simple statut d'alias ne suffisait pas, l'apex .be
-# servait tout le site en 200 (duplicata intégral). Un seul saut, chemin conservé.
-http://limousinebruxelles.be/*       https://limousinebruxelles.com/:splat    301!
-https://limousinebruxelles.be/*      https://limousinebruxelles.com/:splat    301!
-http://www.limousinebruxelles.be/*   https://limousinebruxelles.com/:splat    301!
-https://www.limousinebruxelles.be/*  https://limousinebruxelles.com/:splat    301!
+# limousinebruxelles.be = vitrine française, l'adresse reste en .be
+# L'ordre compte : Netlify applique la première règle qui correspond.
+# 1. www -> apex, pour n'avoir qu'une seule forme du domaine
+http://www.limousinebruxelles.be/*   https://limousinebruxelles.be/:splat     301!
+https://www.limousinebruxelles.be/*  https://limousinebruxelles.be/:splat     301!
+# 2. l'anglais et l'espagnol n'ont rien à faire sur le .be : renvoi vers .com
+https://limousinebruxelles.be/en/*   https://limousinebruxelles.com/en/:splat 301!
+https://limousinebruxelles.be/es/*   https://limousinebruxelles.com/es/:splat 301!
+# 3. http -> https sur le .be
+http://limousinebruxelles.be/*       https://limousinebruxelles.be/:splat     301!
+# 4. tout le reste : réécriture (200), le visiteur reste sur .be et voit le français
+#    Les balises canonical continuent de désigner .com : c'est .com qui est indexé,
+#    le .be est une vitrine, sans contenu dupliqué aux yeux de Google.
+https://limousinebruxelles.be/*      /:splat                                  200
 
 # Anciennes URL WordPress -> nouvelles pages françaises
 /home                              /                                        301!
