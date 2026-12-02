@@ -188,7 +188,15 @@ write('_headers', `/*
 
 /* ---- Redirections ---- */
 const frS = fr.slugs, enS = en.slugs, esS = es.slugs;
-write('_redirects', `# Anciennes URL WordPress -> nouvelles pages françaises
+write('_redirects', `# Domaine secondaire limousinebruxelles.be -> domaine principal .com
+# Règles explicites : le simple statut d'alias ne suffisait pas, l'apex .be
+# servait tout le site en 200 (duplicata intégral). Un seul saut, chemin conservé.
+http://limousinebruxelles.be/*       https://limousinebruxelles.com/:splat    301!
+https://limousinebruxelles.be/*      https://limousinebruxelles.com/:splat    301!
+http://www.limousinebruxelles.be/*   https://limousinebruxelles.com/:splat    301!
+https://www.limousinebruxelles.be/*  https://limousinebruxelles.com/:splat    301!
+
+# Anciennes URL WordPress -> nouvelles pages françaises
 /home                              /                                        301!
 /index.php                         /                                        301!
 /services                          /${frS.services}                         301!
