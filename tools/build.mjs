@@ -232,7 +232,11 @@ https://limousinebruxelles.be/es/*   https://limousinebruxelles.com/es/:splat 30
 https://limousinebruxelles.be/fr/*   https://limousinebruxelles.be/:splat     301!
 # 4. http -> https sur le .be
 http://limousinebruxelles.be/*       https://limousinebruxelles.be/:splat     301!
-# 5. tout le reste : réécriture (200) vers /fr/, le visiteur reste sur .be
+# 5. la racine du .be. Le joker /* ne couvre pas le splat vide : sans ces deux
+#    lignes, l'accueil .be retombait sur index.html, devenu anglais.
+https://limousinebruxelles.be/           /fr/index.html                       200
+https://limousinebruxelles.be/index.html /fr/index.html                       200
+# 6. tout le reste : réécriture (200) vers /fr/, le visiteur reste sur .be
 #    Les balises canonical désignent .com : c'est .com qui est indexé,
 #    le .be est une vitrine, sans contenu dupliqué aux yeux de Google.
 https://limousinebruxelles.be/*      /fr/:splat                               200
