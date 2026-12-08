@@ -10,13 +10,25 @@ https://limousinebruxelles.be/es/*   https://limousinebruxelles.com/es/:splat 30
 https://limousinebruxelles.be/fr/*   https://limousinebruxelles.be/:splat     301!
 # 4. http -> https sur le .be
 http://limousinebruxelles.be/*       https://limousinebruxelles.be/:splat     301!
-# 5. Le  est indispensable : sans lui Netlify sert le fichier existant
+# 5. Le point d exclamation final est indispensable : sans lui Netlify sert le fichier existant
 #    plutôt que la réécriture, et .be/contact.html renvoyait la page anglaise.
 #    La racine du .be. Le joker /* ne couvre pas le splat vide : sans ces deux
 #    lignes, l'accueil .be retombait sur index.html, devenu anglais.
 https://limousinebruxelles.be/           /fr/index.html                       200!
 https://limousinebruxelles.be/index.html /fr/index.html                       200!
-# 6. tout le reste : réécriture (200) vers /fr/, le visiteur reste sur .be
+# 6. ressources communes, servies depuis la racine et non depuis /fr/.
+#    Les pages françaises les appellent en ../css/... : juste depuis /fr/ sur
+#    le .com, mais sur le .be la page est à la racine, donc ../ y reste et la
+#    règle 7 cherchait /fr/css/... qui n'existe pas. La page s'affichait alors
+#    sans aucun style ni image.
+https://limousinebruxelles.be/css/*            /css/:splat                    200!
+https://limousinebruxelles.be/js/*             /js/:splat                     200!
+https://limousinebruxelles.be/img/*            /img/:splat                    200!
+https://limousinebruxelles.be/site.webmanifest /site.webmanifest              200!
+https://limousinebruxelles.be/robots.txt       /robots.txt                    200!
+https://limousinebruxelles.be/sitemap.xml      /sitemap.xml                   200!
+https://limousinebruxelles.be/llms.txt         /llms.txt                      200!
+# 7. tout le reste : réécriture (200) vers /fr/, le visiteur reste sur .be
 #    Les balises canonical désignent .com : c'est .com qui est indexé,
 #    le .be est une vitrine, sans contenu dupliqué aux yeux de Google.
 https://limousinebruxelles.be/*      /fr/:splat                               200!
